@@ -1,0 +1,55 @@
+h1 {
+  text-align: center;
+  margin-top: 50px;
+  /* background: red; */
+}
+
+#con {
+  /* margin-top: 15px; */
+
+  text-align: center;
+}
+
+.desc {
+  margin-left: 20px;
+}
+/* main table  */
+.item {
+  border-collapse: collapse;
+  width: 80%;
+}
+
+.items {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+}
+
+.fm {
+  margin-left: 30px;
+}
+
+.form {
+  background-color: greenyellow;
+  height: 230px;
+  width: 400px;
+
+  border: solid;
+  border-radius: 20px;
+  margin: 0 auto;
+}
+
+#con {
+  text-align: center;
+}
+
+#button1 {
+}
+
+.colname {
+  background-color: cornflowerblue;
+}
+
+.rowname {
+  background-color: cadetblue;
+}
