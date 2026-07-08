@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <fieldset>
+      <legend>Product cart</legend>
+
+      <form action="" onkeyup="return calculate();">
+        <table>
+          <tr>
+            <td>Product Name :</td>
+            <td><input type="text" readonly value="Razer DeathAdderV2" /></td>
+          </tr>
+          <tr>
+            <td>Price :</td>
+            <td><input type="text" value="3500" id="productPrice" /></td>
+          </tr>
+          <tr>
+            <td>Quantity :</td>
+            <td><input type="number" id="productQuantity" min="1" /></td>
+            <td><span id="quantityError"></span></td>
+          </tr>
+
+          <tr>
+            <td>Total Amount :</td>
+            <td><input type="text" name="" id="totalAmount" readonly /></td>
+          </tr>
+          <tr>
+            <td>
+              <input
+                type="button"
+                value="Add to cart"
+                id="button"
+                style="display: none"
+              />
+            </td>
+          </tr>
+        </table>
+      </form>
+    </fieldset>
+
+    <script src="script.js"></script>
+  </body>
+</html>
