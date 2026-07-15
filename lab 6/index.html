@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Student Registration</title>
+  </head>
+
+  <body>
+    <div class="form-container">
+      <h1>Student Registration</h1>
+      <br />
+
+      <form action="" onsubmit="return validation();">
+        <table id="table">
+          <tr>
+            <td>
+              <b>First Name <span>*</span> :</b>
+            </td>
+            <td><input type="text" id="firstName" /></td>
+            <td><span id="firstNameError"></span></td>
+          </tr>
+
+          <tr>
+            <td>
+              <b>Last Name <span>*</span> :</b>
+            </td>
+            <td><input type="text" id="lastName" /></td>
+            <td><span id="lastNameError"></span></td>
+          </tr>
+
+          <tr>
+            <td>
+              <b>Email <span>*</span> :</b>
+            </td>
+            <td><input type="email" id="email" /></td>
+            <td><span id="emailError"></span></td>
+          </tr>
+
+          <tr>
+            <td>
+              <b>Student ID <span>*</span> :</b>
+            </td>
+            <td><input type="text" id="studentID" /></td>
+            <td><span id="studentIDError"></span></td>
+          </tr>
+
+          <tr>
+            <td>
+              <b>Credits Completed <span>*</span> :</b>
+            </td>
+            <td><input type="number" id="creditsCompleted" /></td>
+            <td><span id="creditsError"></span></td>
+          </tr>
+
+          <tr>
+            <td>
+              <b>Department <span>*</span> :</b>
+            </td>
+            <td>
+              <select id="department">
+                <option value="">Select Department</option>
+                <option value="Mathematics">Mathematics</option>
+                <option value="English">English</option>
+                <option value="Physics">Physics</option>
+                <option value="Engineering">Engineering</option>
+              </select>
+            </td>
+            <td><span id="departmentError"></span></td>
+          </tr>
+
+          <tr>
+            <td colspan="3">
+              <button type="submit">Submit</button>
+            </td>
+          </tr>
+        </table>
+      </form>
+    </div>
+
+    <div class="registered">
+      <h1>Registered Students</h1>
+      <ul></ul>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
