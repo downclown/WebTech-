@@ -1,0 +1,202 @@
+<!-- <!doctype html>
+<html>
+  <head>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="container">
+      <div id="boxA">A</div>
+      <div id="boxB">B</div>
+      <div id="boxC">C</div>
+      <div id="boxD">D</div>
+    </div>
+  </body>
+</html> -->
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Registration Form</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <h1>Welcome</h1>
+
+    <div class="body">
+      <!-- Registration Form -->
+      <div class="main">
+        <form action="" onsubmit="return validation();">
+          <table>
+            <!-- Full Name -->
+            <tr>
+              <td>Full Name :</td>
+              <td><input type="text" id="fullname" /></td>
+            </tr>
+            <tr>
+              <td></td>
+              <td><span id="nameError"></span></td>
+            </tr>
+
+            <!-- Password -->
+            <tr>
+              <td>Password :</td>
+              <td><input type="password" id="password" /></td>
+            </tr>
+            <tr>
+              <td></td>
+              <td><span id="passwordError"></span></td>
+            </tr>
+
+            <!-- Confirm Password -->
+            <tr>
+              <td>Confirm Password :</td>
+              <td><input type="password" id="confirmPassword" /></td>
+            </tr>
+            <tr>
+              <td></td>
+              <td><span id="confirmPasswordError"></span></td>
+            </tr>
+
+            <!-- Student ID -->
+            <tr>
+              <td>Student ID :</td>
+              <td><input type="text" id="studentId" /></td>
+            </tr>
+            <tr>
+              <td></td>
+              <td><span id="studentIdError"></span></td>
+            </tr>
+
+            <!-- Age -->
+            <tr>
+              <td>Age :</td>
+              <td><input type="number" id="age" /></td>
+            </tr>
+            <tr>
+              <td></td>
+              <td><span id="ageError"></span></td>
+            </tr>
+
+            <!-- Email -->
+            <tr>
+              <td>Email :</td>
+              <td><input type="email" id="email" /></td>
+            </tr>
+            <tr>
+              <td></td>
+              <td><span id="emailError"></span></td>
+            </tr>
+
+            <!-- Date of Birth -->
+            <tr>
+              <td>Date of Birth :</td>
+              <td><input type="date" id="dob" /></td>
+            </tr>
+            <tr>
+              <td></td>
+              <td><span id="dobError"></span></td>
+            </tr>
+
+            <!-- Gender -->
+            <tr>
+              <td>Gender :</td>
+              <td>
+                <input type="radio" id="male" name="gender" value="Male" />Male
+                <!-- <label for="male">Male</label> -->
+
+                <input
+                  type="radio"
+                  id="female"
+                  name="gender"
+                  value="Female"
+                />Female
+                <!-- <label for="female">Female</label> -->
+              </td>
+            </tr>
+            <tr>
+              <td></td>
+              <td><span id="genderError"></span></td>
+            </tr>
+
+            <!-- Skills -->
+            <tr>
+              <td>Skills :</td>
+              <td>
+                <input type="checkbox" id="html" value="HTML" />HTML
+                <!-- <label for="html">HTML</label> -->
+
+                <input type="checkbox" id="css" value="CSS" />CSS
+                <!-- <label for="css">CSS</label> -->
+
+                <input type="checkbox" id="js" value="JavaScript" />JS
+                <!-- <label for="js">JavaScript</label> -->
+              </td>
+            </tr>
+            <tr>
+              <td></td>
+              <td><span id="skillError"></span></td>
+            </tr>
+
+            <!-- Course -->
+            <tr>
+              <td>Course :</td>
+              <td>
+                <select id="courses">
+                  <option value="">Select Course</option>
+                  <option value="maths">Pure Maths</option>
+                  <option value="amaths">Applied Maths</option>
+                  <option value="tphysics">Theoretical Physics</option>
+                  <option value="aphysics">Applied Physics</option>
+                </select>
+              </td>
+            </tr>
+            <tr>
+              <td></td>
+              <td><span id="courseError"></span></td>
+            </tr>
+
+            <!-- Profile Picture -->
+            <tr>
+              <td>Profile Picture :</td>
+              <td>
+                <input type="file" id="photo" accept="image/*" />
+              </td>
+            </tr>
+            <tr>
+              <td></td>
+              <td><span id="photoError"></span></td>
+            </tr>
+
+            <!-- Buttons -->
+            <tr>
+              <td></td>
+              <td>
+                <button type="submit">Register</button>
+                <button type="reset">Reset</button>
+              </td>
+            </tr>
+          </table>
+        </form>
+      </div>
+
+      <!-- Student List -->
+      <div class="side">
+        <table border="1" id="studentTable">
+          <tr bgcolor="grey">
+            <th>Name</th>
+            <th>ID</th>
+            <th>Age</th>
+            <th>Email</th>
+            <th>Gender</th>
+            <th>Course</th>
+          </tr>
+        </table>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

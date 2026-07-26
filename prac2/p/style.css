@@ -1,0 +1,43 @@
+#container {
+  width: 270px;
+  height: 180px;
+  border: 1px solid black;
+  position: relative;
+}
+
+#boxA {
+  width: 40px;
+  height: 40px;
+  border: 1px solid black;
+  position: absolute;
+  top: 20px;
+  left: 20px;
+}
+
+#boxB {
+  width: 40px;
+  height: 40px;
+  border: 1px solid black;
+  position: absolute;
+  top: 40px;
+  left: 40px;
+}
+
+#boxC {
+  width: 40px;
+  height: 40px;
+  border: 1px solid black;
+  position: absolute;
+  bottom: 30px;
+  right: 80px;
+}
+
+#boxD {
+  width: 0px;
+  height: 80px;
+  border: 1px solid black;
+  position: absolute;
+  top: 0;
+  right: 0;
+  visibility: hidden;
+}

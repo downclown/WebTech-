@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Welcome</h1>
+    <div class="body">
+      <div class="main">
+        <form action="" onsubmit="return validation();">
+          <table>
+            <tr>
+              <td>Fullname :</td>
+              <td><input type="text" id="fullname" /></td>
+              <tr>
+                <td></td>
+                <td><span id="nameError"></span></td>
+              </tr>
+            </tr>
+            <tr>
+              <td>Student ID :</td>
+              <td><input type="text" id="studentId" /></td>
+              <tr>
+                <td></td>
+                <td><span id="studentIdError"></span></td>
+              </tr>
+            </tr>
+            <tr>
+              <td>Age :</td>
+              <td><input type="number" id="age" /></td>
+              <tr>
+                <td></td>
+                <td><span id="ageError"></span></td>
+              </tr>
+            </tr>
+            <tr>
+              <td>Email :</td>
+              <td><input type="text" id="email" /></td>
+              <tr>
+                <td></td>
+                 <td><span id="emailError"></span></td>
+
+              </tr>
+            </tr>
+            <tr>
+              <td>Courses :</td>
+              <td>
+                <select id="courses">
+                  <option value=""></option>
+                  <option value="maths">Pure Maths</option>
+                  <option value="amaths">Applied Maths</option>
+                  <option value="tphysics">Theroritical Physics</option>
+                  <option value="aphysics">Applied Physics</option>
+                </select>
+              </td>
+              <tr>>
+                <td></td>
+                 <td><span id="courseError"></span></td>
+
+              </tr>
+            </tr>
+            <tr>
+              <td></td>
+              <td><button>Register</button></td>
+            </tr>
+          </table>
+        </form>
+      </div>
+      
+      <div class="side">
+        <table border="1"  id="studentTable">
+          <tr bgcolor="grey">
+          <th>Name</th>
+          <th>ID</th>
+          <th>Age</th>
+          <th>Email</th>
+          </tr>
+          <tr bgcolor="lightgrey"></tr>
+        </table>
+      </div>
+    </div>
+  </body>
+  <script src="script.js"></script>
+</html>

@@ -1,0 +1,36 @@
+* {
+  margin: 0;
+}
+
+.main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px;
+  gap: 20px;
+}
+header {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  text-align: center;
+  background: blue;
+}
+.main {
+  /* height: 300px;
+  width: 00px; */
+}
+
+fieldset {
+  width: 350px;
+  height: 200px;
+}
+footer {
+  position: fixed;
+  width: 100%;
+  text-align: center;
+  bottom: 0;
+  left: 0;
+  background-color: aqua;
+  /* height: 50px; */
+}

@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>My E-commerce Site</h1>
+    </header>
+    <div class="main">
+      <div class="cart-form">
+        <form action="" ">
+          <fieldset>
+            <legend>Add To Cart</legend>
+            <table>
+              <tr>
+                <td>Item :</td>
+                <td>Razer Deathadder V3</td>
+              </tr>
+
+              <tr>
+                <td>Price :</td>
+                <td>500 tk</td>
+              </tr>
+
+              <tr>
+                <td>Quantity</td>
+                <td>
+                  <input type="number" id="quantity" oninput="calculateTotal()"
+                  onchange="calculateTotal()" min="1" value="1" />
+                </td>
+                <td><span id="quantityError"></span></td>
+              </tr>
+
+              <tr>
+                <td>Total Price :</td>
+                <td ><span id="totalPrice">0</span></td>
+                
+              </tr>
+
+              <tr>
+                <td ><span id="coupon"></span></td>
+              </tr>
+            </table>
+          </fieldset>
+        </form>
+      </div>
+      <div class="checkout-form">
+        <fieldset>
+          <legend>Checkout</legend>
+          <table>
+            <tr>
+              <td>Shipping Address :</td>
+              <td>
+                <!-- <input type="text" value="Razer Deathadder V3" disabled /> -->
+                <textarea name="" id="address" ></textarea>
+              </td>
+            </tr>
+
+            <tr>
+              <td>Delivery :</td>
+              <td>
+                <select name="" id="delivery" onchange="calculateTotal()">
+                <option value=""></option>
+                <option value="inside">Inside Dhaka</option>
+                <option value="outside">Outside Dhaka</option>
+              </select>
+            </td>
+            </tr>
+
+            <tr>
+              <td>Cost : </td>
+              <td><span id="totalCost">0</span></td>
+            </tr>
+            
+            <tr>
+              <td><input type="checkbox" onchange="showButton()"></td>
+              <td>I agree to all the rules</td>
+            </tr>
+
+            <tr>
+              <td></td>
+              <td><button id="button" hidden  >Submit</button></td>
+            </tr>
+          </table>
+        </fieldset>
+      </div>
+      
+    </div>
+    <footer>Copyright © 2026</footer>
+  </body>
+
+  <script src="script.js"></script>
+</html>

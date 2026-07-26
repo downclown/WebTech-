@@ -1,0 +1,36 @@
+* {
+  padding: 0px;
+  margin: 0px;
+}
+
+.body {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+h1 {
+  text-align: center;
+
+  padding-bottom: 20px;
+}
+
+.main {
+  height: 300px;
+  width: 300px;
+  background-color: pink;
+  padding: 30px;
+  /* margin: 0 auto; */
+}
+
+.side {
+  height: 300px;
+  width: 300px;
+  background-color: pink;
+
+  /* margin: 0 auto; */
+}
+
+button {
+  margin-top: 15px;
+}
